@@ -3,7 +3,7 @@ FROM gotenberg/gotenberg:9.12.0-libreoffice
 USER root
 
 # hadolint ignore=DL3008
-RUN echo "deb http://debian.org trixie contrib" \
+RUN echo "deb http://deb.debian.org/debian trixie contrib" \
       > /etc/apt/sources.list.d/contrib.list \
     && echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" \
       | debconf-set-selections \
