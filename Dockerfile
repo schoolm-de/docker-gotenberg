@@ -1,4 +1,4 @@
-FROM gotenberg/gotenberg:9.12.0-libreoffice
+FROM gotenberg/gotenberg:9.17.1-libreoffice
 
 USER root
 
